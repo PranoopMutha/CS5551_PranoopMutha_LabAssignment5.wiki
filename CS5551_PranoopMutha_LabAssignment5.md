@@ -7,6 +7,6 @@ In a nutshell, once we run the code, the Clarifai API will be asking to allow fo
 The Clarifai API offers image and video recognition as a service. Whether you have one image or billions, you are only steps away from using artificial intelligence to 'see' what's inside your visual content.
 
 1. Clarifai API Permission:
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment5/blob/master/documentation/Clarifai%20Access%20Page.png">
 
-
-1. Clarifai API:
+2. Clarifai API:
