@@ -21,10 +21,13 @@ This is the gallery of the device, where we are required to select the image(s).
 4. Clarifai API output examples:
     a. UMKC ID:
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment5/blob/master/documentation/Clarifai%20UMKC%20Id%20Card.PNG">
+
    b. Head Phones:
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment5/blob/master/documentation/Clarifai%20Head%20Phones.PNG">
+
   c. Google Maps:
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment5/blob/master/documentation/Clarifai%20API%20Google%20Maps.png">
+
   d. Key Chain:
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment5/blob/master/documentation/Clarifai%20API%20keychain.PNG">
 
