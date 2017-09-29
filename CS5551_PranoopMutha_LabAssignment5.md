@@ -5,6 +5,8 @@ In a nutshell, once we run the code, the Clarifai API will be asking to allow fo
 
 https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment5/blob/master/documentation/Clarifai%20API%20home%20page.png
 
+https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment5/blob/master/documentation/Clarifai%20Gallery.png
+
 https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment5/blob/master/documentation/Clarifai%20API%20Google%20Maps.png
 
 https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment5/blob/master/documentation/Clarifai%20API%20keychain.PNG
